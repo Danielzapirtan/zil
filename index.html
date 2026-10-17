@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ore de lucru 2027 · România</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: #f5f7fc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+    }
+
+    .card {
+      max-width: 1100px;
+      width: 100%;
+      background: white;
+      border-radius: 2rem;
+      box-shadow: 0 20px 35px -8px rgba(0, 20, 30, 0.15), 0 8px 18px -6px rgba(0, 0, 0, 0.05);
+      padding: 2rem 2rem 2.2rem;
+      transition: all 0.2s;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #0b2b3b;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.35rem;
+    }
+
+    h1 span {
+      background: #e8edf9;
+      color: #1e4a6b;
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+      letter-spacing: 0;
+    }
+
+    .subhead {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.8rem;
+      color: #3c5a6b;
+      border-bottom: 1px solid #d9e2ef;
+      padding-bottom: 1rem;
+    }
+
+    .subhead p {
+      font-size: 1rem;
+      background: #eef3fa;
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      font-weight: 500;
+    }
+
+    .subhead .total-ore {
+      font-weight: 700;
+      color: #0b2b3b;
+      background: #d9e6f2;
+      padding: 0.4rem 1.2rem;
+      border-radius: 30px;
+      font-size: 1.1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 1rem;
+    }
+
+    .month-card {
+      background: #ffffff;
+      border-radius: 1.4rem;
+      padding: 1.2rem 0.8rem 1rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02), 0 4px 16px -4px rgba(0, 30, 50, 0.08);
+      border: 1px solid #e3eaf2;
+      transition: transform 0.1s ease, box-shadow 0.2s ease;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .month-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 22px -8px rgba(0, 45, 70, 0.2);
+      border-color: #bed4e8;
+    }
+
+    .month-name {
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: #1b3f57;
+      margin-bottom: 0.4rem;
+      text-transform: capitalize;
+    }
+
+    .ore-lucru {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #0a2e44;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin: 0.2rem 0 0.4rem;
+    }
+
+    .ore-lucru small {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #5f7e94;
+      margin-left: 2px;
+    }
+
+    .zile-lucratoare {
+      font-size: 0.85rem;
+      color: #58758b;
+      background: #f0f5fb;
+      padding: 0.25rem 0.5rem;
+      border-radius: 30px;
+      display: inline-block;
+      margin-top: 0.4rem;
+      font-weight: 500;
+    }
+
+    .footer-note {
+      margin-top: 1.8rem;
+      font-size: 0.8rem;
+      color: #6d8aa3;
+      text-align: center;
+      border-top: 1px solid #d9e2ef;
+      padding-top: 1.2rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-note span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .footer-note i {
+      font-style: normal;
+      font-weight: 600;
+      color: #1b3f57;
+    }
+
+    @media (max-width: 550px) {
+      .card {
+        padding: 1.5rem 1.2rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+        flex-wrap: wrap;
+      }
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+      }
+      .ore-lucru {
+        font-size: 1.8rem;
+      }
+      .month-name {
+        font-size: 1rem;
+      }
+      .subhead {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>
+      📅 Ore de lucru 2027
+      <span>România</span>
+    </h1>
+    <div class="subhead">
+      <p>🇷🇴 Zile lucrătoare × 8h/zi · sărbători legale</p>
+      <div class="total-ore">Total: 2016 ore</div>
+    </div>
+
+    <!-- Grid-ul cu lunile va fi populat cu JavaScript -->
+    <div class="grid" id="grid-luni"></div>
+
+    <div class="footer-note">
+      <span>🔹 <i>252</i> zile lucrătoare</span>
+      <span>🔹 <i>9</i> sărbători legale în zile lucrătoare</span>
+      <span>🔹 <i>8h</i> pe zi</span>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      // Datele pentru 2027: zile lucrătoare pe lună, conform sărbătorilor legale românești.
+      // Sursa: calcule pe baza zilelor lucrătoare (luni-vineri) minus sărbătorile legale care pică în timpul săptămânii.
+      // Total 252 zile lucrătoare → 2016 ore.
+      const luni = [
+        { nume: 'ianuarie', zile: 18 },
+        { nume: 'februarie', zile: 20 },
+        { nume: 'martie', zile: 23 },
+        { nume: 'aprilie', zile: 21 },
+        { nume: 'mai', zile: 20 },
+        { nume: 'iunie', zile: 20 },
+        { nume: 'iulie', zile: 22 },
+        { nume: 'august', zile: 22 },
+        { nume: 'septembrie', zile: 22 },
+        { nume: 'octombrie', zile: 21 },
+        { nume: 'noiembrie', zile: 21 },
+        { nume: 'decembrie', zile: 22 }
+      ];
+
+      // Verificare sumă (opțională, dar utilă pentru consistență)
+      // Suma zilelor = 18+20+23+21+20+20+22+22+22+21+21+22 = 252 → 252*8 = 2016
+
+      const grid = document.getElementById('grid-luni');
+      const ORE_PE_ZI = 8;
+
+      // Funcție pentru formatare număr cu puncte de mie (ex: 2016 → 2.016)
+      function formatNumber(n) {
+        return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      }
+
+      luni.forEach(luna => {
+        const ore = luna.zile * ORE_PE_ZI;
+        const card = document.createElement('div');
+        card.className = 'month-card';
+
+        // Numele lunii cu majusculă
+        const numeLuna = luna.nume.charAt(0).toUpperCase() + luna.nume.slice(1);
+
+        card.innerHTML = `
+          <div class="month-name">${numeLuna}</div>
+          <div class="ore-lucru">${formatNumber(ore)}<small>h</small></div>
+          <div class="zile-lucratoare">${luna.zile} zile</div>
+        `;
+
+        grid.appendChild(card);
+      });
+
+      // Actualizează totalul în subhead (deja e hardcodat, dar îl calculăm dinamic pentru corectitudine)
+      const totalZile = luni.reduce((acc, l) => acc + l.zile, 0);
+      const totalOre = totalZile * ORE_PE_ZI;
+      const totalElement = document.querySelector('.total-ore');
+      if (totalElement) {
+        totalElement.textContent = `Total: ${formatNumber(totalOre)} ore`;
+      }
+
+      // Opțional: actualizează și notele din footer cu zilele totale
+      const footerZile = document.querySelector('.footer-note span:first-child i');
+      if (footerZile) {
+        footerZile.textContent = totalZile;
+      }
+    })();
+  </script>
+</body>
+</html>
